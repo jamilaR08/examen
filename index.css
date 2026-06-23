@@ -120,3 +120,81 @@ margin-top: 40px;
 .logos img{
     width: 40px;
 }
+
+
+
+.projettitre p{
+    color: rgb(246, 104, 52);
+    font: 800;
+    font-style: bold;
+    font-family: fantasy;
+    text-align: center;
+    
+    
+
+}
+
+    
+.projet1{
+    background-color:rgb(43, 42, 42) ;
+    width: 300px;
+    height: 250px;
+    border-radius: 20px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.projet1img img {
+
+    display: block;
+    width: 100%;
+}
+
+.texticon{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 30px;
+
+}
+.viewicon img{
+    display: flex;
+    
+}
+
+
+.text{
+        display: flex;
+        flex-direction: column;
+        color: aliceblue;
+        
+        
+}
+
+.projet2{
+    background-color:rgb(43, 42, 42) ;
+    width: 300px;
+    height: 250px;
+    border-radius: 20px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.projet{
+
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    
+}
+
+
+.projet2img img {
+
+    display: block;
+    width: 100%;
+}
+
